@@ -6,23 +6,23 @@
 
 ---
 
-#**简介**
+## 简介
 
 [DMIT, Inc.](https://www.dmit.io/aff.php?aff=15036)2018 年创建, 美籍华人商家, ASN AS906/AS54574。目前主营中国香港、美国洛杉矶以及日本东京的独立服务器和 KVM VPS。也是搬瓦工(Bandwagon host)部分机房的上游服务商。技术实力不错. 支持支付宝、微信、PayPal 付款，支持中文/英文客服。
 
-#**官网**
+## 官网
 [dmit.io](https://www.dmit.io/aff.php?aff=15036)
 
-#**套餐内容**
+## 套餐内容
 
 套餐|CPU|内存|硬盘|流量及带宽|IP
 :--:|:--:|:--:|:--:|:--:
 LAX.Pro.MALIBU|1v CPU|1GB|20GB SSD|1TB@1Gbps|1xIPv4 & 1xIPv6/64
 
-#**线路优化**
+## 线路优化
 LAX.Pro.MALIBU 美西优化线路，IPv4走CN2GIA，IPv6走CMIN2+9929，属于电信、联通、移动各自优化线路，电信是cn2gia高端线路，三网可用度极高，延迟稳定。
 
-#**特色亮点**
+## 特色亮点
 DMIT优化线路的IP更换政策是目前少有的免费策略，具体为
 
 > 20.1 针对Premium & Eyeball网络配置文件：
@@ -33,7 +33,7 @@ DMIT优化线路的IP更换政策是目前少有的免费策略，具体为
  - 其他情况：**可以随时要求立即更换，费用为5.00美元。**
   （以上为不完全引用，详情请移步DMIT官网）
 
-#**基本配置**
+## 基本配置
 
 ```
 asic System Information:
@@ -84,23 +84,21 @@ Geekbench 5 test failed. Run manually to determine cause.
  单线程写测试:          29638.52 MB/s
 ```
 
-#**IP质量**
+## IP质量
 ![image.png][1]
 ![image.png][2]
 ![image.png][3]
 
-#**网络质量三网回程**
+## 网络质量三网回程
 **IPv4↓**
 ![image.png][4]
 **IPv6↓**
 ![image.png][5]
 
-#**iperf3测试**
+## iperf3测试
 ![image.png][6]
 
-
 *注意：本文以指导建站和搭建测试环境为测试方向，测试表现基于本地测试环境及现时表现，不构成购买依据，购买判断需以自行测试为准，购买vps并使用需注意购买者地区法律要求，不可用于法律限制的用途。*
-
 
   [1]: https://vpschain.nemoy.de/usr/uploads/2026/03/1761451185.png
   [2]: https://vpschain.nemoy.de/usr/uploads/2026/03/171356001.png
