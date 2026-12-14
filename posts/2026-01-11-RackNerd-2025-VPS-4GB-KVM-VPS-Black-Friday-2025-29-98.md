@@ -2,7 +2,7 @@
 
 📅 发布：`2026-01-11` | 🔄 更新：`2026-04-09` | 📂 分类：`评测` | 🏷️ 标签：`Racknerd` `vps` `性价比` `美西`
 
-> [⬅️ 返回文章总目录](../README.md) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
+> [⬅️ 返回文章总目录](../README.md) · [🔗 阅读官网原文](https://vpschain.nemoy.de/test/2026/01/11/RackNerd-2025-VPS-4GB-KVM-VPS-Black-Friday-2025-29-98.html) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
 
 ---
 

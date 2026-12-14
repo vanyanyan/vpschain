@@ -2,7 +2,7 @@
 
 📅 发布：`2026-04-19` | 📂 分类：`评测` | 🏷️ 标签：`vps` `三网优化` `搬瓦工` `洛杉矶` `美西`
 
-> [⬅️ 返回文章总目录](../README.md) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
+> [⬅️ 返回文章总目录](../README.md) · [🔗 阅读官网原文](https://vpschain.nemoy.de/test/2026/04/19/Bandwagon-Megabox-Pro-VPS-49.html) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
 
 ---
 

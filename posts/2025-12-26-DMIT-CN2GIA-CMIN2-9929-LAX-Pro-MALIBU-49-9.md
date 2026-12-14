@@ -2,7 +2,7 @@
 
 📅 发布：`2025-12-26` | 🔄 更新：`2026-03-25` | 📂 分类：`评测` | 🏷️ 标签：`dmit` `malibu` `vps` `优化线路` `美西`
 
-> [⬅️ 返回文章总目录](../README.md) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
+> [⬅️ 返回文章总目录](../README.md) · [🔗 阅读官网原文](https://vpschain.nemoy.de/test/2025/12/26/DMIT-CN2GIA-CMIN2-9929-LAX-Pro-MALIBU-49-9.html) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
 
 ---
 

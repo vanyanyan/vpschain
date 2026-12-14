@@ -2,7 +2,7 @@
 
 📅 发布：`2026-11-25` | 📂 分类：`评测` | 🏷️ 标签：`Elite Network` `SaltyFish` `咸鱼云` `德国VPS` `欧洲VPS` `法兰克福`
 
-> [⬅️ 返回文章总目录](../README.md) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
+> [⬅️ 返回文章总目录](../README.md) · [🔗 阅读官网原文](https://vpschain.nemoy.de/test/2026/11/25/SaltyFish-fra-e1-mini-1.html) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
 
 ---
 

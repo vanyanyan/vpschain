@@ -2,7 +2,7 @@
 
 📅 发布：`2026-07-03` | 📂 分类：`评测` | 🏷️ 标签：`vmiss` `香港`
 
-> [⬅️ 返回文章总目录](../README.md) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
+> [⬅️ 返回文章总目录](../README.md) · [🔗 阅读官网原文](https://vpschain.nemoy.de/test/2026/07/03/VMISS-HK-DC1-vs-HK-DC2-IPv4.html) · [🌐 VPSChain 官网](https://vpschain.nemoy.de) · [📢 Telegram 补货监控频道](https://t.me/vpschain)
 
 ---
 
